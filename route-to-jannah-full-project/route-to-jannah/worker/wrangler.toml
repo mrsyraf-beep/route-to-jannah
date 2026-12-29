@@ -1,0 +1,11 @@
+name = "route-to-jannah-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "route-to-jannah-7a9fe"
+FIREBASE_DATABASE_URL = "https://route-to-jannah-7a9fe-default-rtdb.asia-southeast1.firebasedatabase.app"
+FIREBASE_API_KEY = "REPLACE_WITH_FIREBASE_WEB_API_KEY"
+
+[triggers]
+crons = ["*/5 * * * *"]
